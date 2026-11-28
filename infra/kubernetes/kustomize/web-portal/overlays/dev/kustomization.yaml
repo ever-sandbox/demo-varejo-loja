@@ -1,0 +1,7 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+images:
+- digest: sha256:42c030100f063ea0f5674557086bfd7fc2f37bf7a7580569115237335196c00d
+  name: ghcr.io/ever-sandbox/web-portal
+kind: Kustomization
+resources:
+- ../../base
