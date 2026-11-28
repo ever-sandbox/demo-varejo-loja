@@ -1,6 +1,6 @@
 # Interface local padronizada (mesmos comandos em todos os monorepos de produto).
 COMPOSE := docker compose --env-file .env -f apps/backend/loja-api/docker/docker-compose.yml
-HERMES := uvx --from git+https://github.com/ever-sandbox/hermes-engine@hermes/v0.20.0 hermes
+HERMES := uvx --from git+https://github.com/ever-sandbox/hermes-engine@hermes/v0.20.4 hermes
 SEED_DIR ?= local
 .PHONY: help local-up db-migrate seed test local-down local-reset plan doctor toolchain
 
