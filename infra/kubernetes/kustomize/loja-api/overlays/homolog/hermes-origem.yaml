@@ -1,6 +1,6 @@
 alvo: loja-api
 assinada: true
-commit: 3615909354cf495caca6f3663ceeca3d1cb27d63
-digest: sha256:2cadbcbbd4e4b703c8c5435952ff5dfa3a0f711b3d2af7b65ae9215b24efc77e
-execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46164216673
+commit: 7eaec28c483bdcf34e8c917afeee3977a96c2b6e
+digest: sha256:31cf190e6b63ccc238d6f46a8ad815ac8e13b129c978d1065d09ec56f4a07b7c
+execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46170374579
 imagem: ghcr.io/ever-sandbox/loja-loja-api
