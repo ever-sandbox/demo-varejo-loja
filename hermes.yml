@@ -15,8 +15,9 @@ ciclo:
       smoke: true
     - nome: prod
       promove_de: homolog
-      producao: true          # exige candidata (rc) e aprovação de outra pessoa
+      producao: true          # exige candidata aceita (UAT) e aprovação de outra pessoa
       aprovadores: []         # vazio = aprovadores padrão da org
+      aceite: []              # quem aceita a candidata (UAT); vazio = aprovadores
 
 seguranca:
   nivel: silver            # wood | bronze | silver | gold
@@ -30,4 +31,4 @@ alvos:
       contem: ok
 
 engine:
-  ref: hermes/v0.10.0
+  ref: hermes/v0.11.0
