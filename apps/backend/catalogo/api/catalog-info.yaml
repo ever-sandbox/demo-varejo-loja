@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: catalogo-api
+  title: catalogo-api
+  description: API do catálogo de produtos
+  tags: [loja]
+  annotations:
+    github.com/project-slug: ever-sandbox/demo-varejo-loja
+    backstage.io/source-location: url:https://github.com/ever-sandbox/demo-varejo-loja/tree/main/apps/backend/catalogo/api
+    backstage.io/techdocs-ref: dir:.
+    sonarqube.org/project-key: demo-varejo-loja:catalogo-api
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/squad-loja
+  system: loja
+  providesApis:
+    - catalogo-api-v1
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: catalogo-api-v1
+  description: Contrato HTTP v1 do catalogo-api
+spec:
+  type: openapi
+  lifecycle: experimental
+  owner: group:default/squad-loja
+  system: loja
+  definition:
+    $text: ./api/v1/openapi.yaml

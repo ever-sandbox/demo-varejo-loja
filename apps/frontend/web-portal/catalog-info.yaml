@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: web-portal
+  title: web-portal
+  description: Portal web da loja
+  tags: [loja]
+  annotations:
+    github.com/project-slug: ever-sandbox/demo-varejo-loja
+    backstage.io/source-location: url:https://github.com/ever-sandbox/demo-varejo-loja/tree/main/apps/frontend/web-portal
+    backstage.io/techdocs-ref: dir:.
+    sonarqube.org/project-key: demo-varejo-loja:web-portal
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/squad-loja
+  system: loja
+  dependsOn:
+    - component:default/loja-api
+    - component:default/catalogo-api

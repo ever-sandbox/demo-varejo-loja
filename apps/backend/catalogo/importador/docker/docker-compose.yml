@@ -1,0 +1,8 @@
+# Stack local do catalogo-importador. A partir da raiz: docker compose -f apps/backend/catalogo/importador/docker/docker-compose.yml up --build
+name: catalogo-importador
+services:
+  catalogo-importador:
+    build:
+      context: ../../../../..
+      dockerfile: apps/backend/catalogo/importador/Dockerfile
+    ports: ["8082:8080"]

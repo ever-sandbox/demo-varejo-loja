@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: loja-core
+  title: loja-core
+  description: Biblioteca compartilhada do domínio da loja
+  tags: [loja]
+  annotations:
+    github.com/project-slug: ever-sandbox/demo-varejo-loja
+    backstage.io/source-location: url:https://github.com/ever-sandbox/demo-varejo-loja/tree/main/shared/libraries/loja-core
+    backstage.io/techdocs-ref: dir:.
+    sonarqube.org/project-key: demo-varejo-loja:loja-core
+spec:
+  type: library
+  lifecycle: experimental
+  owner: group:default/squad-loja
+  system: loja

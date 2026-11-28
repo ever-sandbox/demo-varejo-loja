@@ -1,0 +1,26 @@
+openapi: 3.1.0
+info:
+  title: catalogo-api
+  version: 1.0.0
+  description: API do catálogo de produtos (subtarget catalogo-api do bounded context catalogo).
+paths:
+  /health:
+    get:
+      summary: Saúde do serviço
+      operationId: getHealth
+      responses:
+        "200": {description: Serviço pronto}
+  /v1/produtos:
+    get:
+      summary: Lista os produtos do catálogo
+      operationId: listProdutos
+      responses:
+        "200":
+          description: Produtos
+          content:
+            application/json:
+              schema:
+                type: array
+                items: {$ref: "./schemas/Produto.yaml"}
+              examples:
+                exemplo: {externalValue: "./examples/produtos.json"}

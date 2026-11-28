@@ -1,0 +1,5 @@
+title: Saudacao
+type: object
+required: [mensagem]
+properties:
+  mensagem: {type: string}
