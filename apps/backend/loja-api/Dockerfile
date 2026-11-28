@@ -1,0 +1,14 @@
+# Contexto = raiz do repo (convenção do Hermes).
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+COPY global.json ./
+COPY shared/libraries/loja-core/ shared/libraries/loja-core/
+COPY apps/backend/loja-api/ apps/backend/loja-api/
+RUN dotnet publish apps/backend/loja-api/src/Loja.Api/Loja.Api.csproj -c Release -o /out
+
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
+WORKDIR /app
+COPY --from=build /out .
+USER app
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "Loja.Api.dll"]
