@@ -18,8 +18,8 @@ permissions:
 
 jobs:
   hermes:
-    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.8.2
+    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.9.0-rc.1
     with:
-      engine-ref: hermes/v0.8.2
+      engine-ref: hermes/v0.9.0-rc.1
     secrets:
       hermes-token: ${{ secrets.HERMES_PAT }}
