@@ -1,4 +1,5 @@
 # hermes.yml v2. Referência: ever-sandbox/hermes-engine (schemas/hermes.schema.json)
+# Teste do cache por conteúdo: comentário sem efeito.
 # Este arquivo descreve o ciclo. Promoção, rollback e hotfix acontecem por PR.
 # Em PRs, o Hermes lê este arquivo da branch BASE: mudanças aqui valem depois do merge.
 version: 2
