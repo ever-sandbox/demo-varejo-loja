@@ -1,0 +1,28 @@
+# Alertas do catalogo-api. Todo alerta tem impacto, owner, severidade, escalonamento e runbook.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: catalogo-api
+  labels: {app: catalogo-api, app.kubernetes.io/part-of: loja}
+spec:
+  groups:
+    - name: catalogo-api
+      rules:
+        - alert: CatalogoApiIndisponivel
+          expr: sum(up{job="catalogo-api"}) == 0
+          for: 5m
+          labels: {severity: critical, owner: squad-loja, escalation: plantao-loja}
+          annotations:
+            summary: "catalogo-api sem nenhuma réplica respondendo"
+            impact: "API do catálogo de produtos (Java) fora do ar"
+            runbook_url: "observability/runbooks/catalogo-api.md#indisponivel"
+        - alert: CatalogoApiErrosAltos
+          expr: |
+            sum(rate(http_server_requests_total{job="catalogo-api",status=~"5.."}[5m]))
+              / sum(rate(http_server_requests_total{job="catalogo-api"}[5m])) > 0.02
+          for: 10m
+          labels: {severity: warning, owner: squad-loja, escalation: canal-loja}
+          annotations:
+            summary: "catalogo-api com mais de 2% de respostas 5xx"
+            impact: "Parte das requisições falhando"
+            runbook_url: "observability/runbooks/catalogo-api.md#erros-altos"

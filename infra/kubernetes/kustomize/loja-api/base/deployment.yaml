@@ -2,19 +2,30 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: loja-api
-  labels: {app: loja-api}
+  labels: {app: loja-api, app.kubernetes.io/part-of: loja}
 spec:
   replicas: 1
   selector:
     matchLabels: {app: loja-api}
   template:
     metadata:
-      labels: {app: loja-api}
+      labels: {app: loja-api, app.kubernetes.io/part-of: loja}
     spec:
       securityContext: {runAsNonRoot: true}
+      terminationGracePeriodSeconds: 30
       containers:
         - name: loja-api
-          image: ghcr.io/ever-sandbox/loja-loja-api
+          # Nome igual ao dos overlays: o Kustomize troca pelo digest promovido.
+          image: ghcr.io/ever-sandbox/loja-api
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /health, port: http}
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: {path: /health, port: http}
+            initialDelaySeconds: 15
+            periodSeconds: 20
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true

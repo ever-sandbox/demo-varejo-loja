@@ -2,23 +2,34 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: catalogo-importador
-  labels: {app: catalogo-importador}
+  labels: {app: catalogo-importador, app.kubernetes.io/part-of: loja}
 spec:
   replicas: 1
   selector:
     matchLabels: {app: catalogo-importador}
   template:
     metadata:
-      labels: {app: catalogo-importador}
+      labels: {app: catalogo-importador, app.kubernetes.io/part-of: loja}
     spec:
       securityContext: {runAsNonRoot: true}
+      terminationGracePeriodSeconds: 30
       containers:
         - name: catalogo-importador
-          image: ghcr.io/ever-sandbox/loja-catalogo-importador
+          # Nome igual ao dos overlays: o Kustomize troca pelo digest promovido.
+          image: ghcr.io/ever-sandbox/catalogo-importador
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /health, port: http}
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: {path: /health, port: http}
+            initialDelaySeconds: 15
+            periodSeconds: 20
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true
             capabilities: {drop: [ALL]}
           resources:
             requests: {cpu: 50m, memory: 128Mi}
-            limits: {memory: 256Mi}
+            limits: {memory: 384Mi}

@@ -1,0 +1,28 @@
+# Alertas do loja-api. Todo alerta tem impacto, owner, severidade, escalonamento e runbook.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: loja-api
+  labels: {app: loja-api, app.kubernetes.io/part-of: loja}
+spec:
+  groups:
+    - name: loja-api
+      rules:
+        - alert: LojaApiIndisponivel
+          expr: sum(up{job="loja-api"}) == 0
+          for: 5m
+          labels: {severity: critical, owner: squad-loja, escalation: plantao-loja}
+          annotations:
+            summary: "loja-api sem nenhuma réplica respondendo"
+            impact: "API de pedidos da loja (.NET) fora do ar"
+            runbook_url: "observability/runbooks/loja-api.md#indisponivel"
+        - alert: LojaApiErrosAltos
+          expr: |
+            sum(rate(http_server_requests_total{job="loja-api",status=~"5.."}[5m]))
+              / sum(rate(http_server_requests_total{job="loja-api"}[5m])) > 0.02
+          for: 10m
+          labels: {severity: warning, owner: squad-loja, escalation: canal-loja}
+          annotations:
+            summary: "loja-api com mais de 2% de respostas 5xx"
+            impact: "Parte das requisições falhando"
+            runbook_url: "observability/runbooks/loja-api.md#erros-altos"

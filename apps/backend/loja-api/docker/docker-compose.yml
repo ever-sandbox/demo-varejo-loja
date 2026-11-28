@@ -1,0 +1,35 @@
+# Stack local do loja-api: serviço, PostgreSQL e Liquibase. Uso pelo Makefile da raiz.
+name: loja
+services:
+  postgres:
+    image: postgres:16.4-alpine
+    environment:
+      POSTGRES_DB: loja
+      POSTGRES_USER: ${LOJA_DB_USER:-loja}
+      POSTGRES_PASSWORD: ${LOJA_DB_PASSWORD:-loja-local}
+    ports: ["5432:5432"]
+    volumes:
+      - loja-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d loja"]
+      interval: 5s
+      retries: 20
+  liquibase:
+    image: liquibase/liquibase:4.29.2
+    profiles: [tools]
+    depends_on: {postgres: {condition: service_healthy}}
+    working_dir: /liquibase/loja
+    environment:
+      LIQUIBASE_COMMAND_USERNAME: ${LOJA_DB_USER:-loja}
+      LIQUIBASE_COMMAND_PASSWORD: ${LOJA_DB_PASSWORD:-loja-local}
+    volumes:
+      - ../../../../infra/database/liquibase/loja:/liquibase/loja:ro
+    command: ["--defaults-file=liquibase.properties", "update"]
+  loja-api:
+    build:
+      context: ../../../..
+      dockerfile: apps/backend/loja-api/Dockerfile
+    ports: ["8080:8080"]
+    depends_on: {postgres: {condition: service_healthy}}
+volumes:
+  loja-db: {}

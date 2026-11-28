@@ -1,0 +1,12 @@
+# SLO do catalogo-importador: indicador, objetivo e janela.
+target: catalogo-importador
+owner: squad-loja
+slos:
+  - nome: disponibilidade
+    indicador: proporção de requisições sem 5xx em /v1/**
+    objetivo: 99.5
+    janela: 28d
+  - nome: latencia
+    indicador: p95 da duração das requisições em /v1/**
+    objetivo_ms: 300
+    janela: 28d

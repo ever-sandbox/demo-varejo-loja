@@ -1,0 +1,28 @@
+# Alertas do catalogo-importador. Todo alerta tem impacto, owner, severidade, escalonamento e runbook.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: catalogo-importador
+  labels: {app: catalogo-importador, app.kubernetes.io/part-of: loja}
+spec:
+  groups:
+    - name: catalogo-importador
+      rules:
+        - alert: CatalogoImportadorIndisponivel
+          expr: sum(up{job="catalogo-importador"}) == 0
+          for: 5m
+          labels: {severity: critical, owner: squad-loja, escalation: plantao-loja}
+          annotations:
+            summary: "catalogo-importador sem nenhuma réplica respondendo"
+            impact: "Importador do catálogo (Java) fora do ar"
+            runbook_url: "observability/runbooks/catalogo-importador.md#indisponivel"
+        - alert: CatalogoImportadorErrosAltos
+          expr: |
+            sum(rate(http_server_requests_total{job="catalogo-importador",status=~"5.."}[5m]))
+              / sum(rate(http_server_requests_total{job="catalogo-importador"}[5m])) > 0.02
+          for: 10m
+          labels: {severity: warning, owner: squad-loja, escalation: canal-loja}
+          annotations:
+            summary: "catalogo-importador com mais de 2% de respostas 5xx"
+            impact: "Parte das requisições falhando"
+            runbook_url: "observability/runbooks/catalogo-importador.md#erros-altos"

@@ -1,0 +1,17 @@
+# Times fictícios da org de teste, no formato do padrão de monorepo (squad-<produto>, -lead,
+# -release-manager e times de plataforma). A última regra que casa com o caminho prevalece.
+*                                   @ever-sandbox/devops
+/apps/                              @ever-sandbox/squad-loja
+/apps/backend/*/api/                @ever-sandbox/squad-loja @ever-sandbox/arquitetura
+/apps/backend/*/*/api/              @ever-sandbox/squad-loja @ever-sandbox/arquitetura
+/apps/backend/*/context/messaging/  @ever-sandbox/squad-loja @ever-sandbox/devops @ever-sandbox/arquitetura
+/apps/backend/*/*/context/messaging/ @ever-sandbox/squad-loja @ever-sandbox/devops @ever-sandbox/arquitetura
+/infra/database/                    @ever-sandbox/squad-loja @ever-sandbox/banco-de-dados @ever-sandbox/devops
+/infra/kubernetes/                  @ever-sandbox/squad-loja @ever-sandbox/sre @ever-sandbox/devops
+/infra/releases/                    @ever-sandbox/squad-loja-release-manager
+/observability/                     @ever-sandbox/squad-loja @ever-sandbox/sre
+/shared/                            @ever-sandbox/devops @ever-sandbox/squad-loja-lead
+/shared/libraries/                  @ever-sandbox/devops @ever-sandbox/squad-loja-lead
+/docs/adr/                          @ever-sandbox/arquitetura @ever-sandbox/squad-loja-lead
+/hermes.yml                         @ever-sandbox/devops @ever-sandbox/squad-loja-lead
+/.github/                           @ever-sandbox/devops @ever-sandbox/squad-loja-lead
