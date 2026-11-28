@@ -27,7 +27,7 @@ alvos:
     loja-api:
       porta: 8080
       caminho: /health
-      contem: texto-que-nao-existe
+      contem: ok
 
 engine:
-  ref: hermes/v0.8.1
+  ref: hermes/v0.8.2
