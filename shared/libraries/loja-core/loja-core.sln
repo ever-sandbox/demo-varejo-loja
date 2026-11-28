@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.Core", "src\Loja.Core\Loja.Core.csproj", "{C78A7B83-187B-51A2-B5DD-B7B4502AF41E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.LojaCore", "src\Loja.LojaCore\Loja.LojaCore.csproj", "{C78A7B83-187B-51A2-B5DD-B7B4502AF41E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.Core.UnitTests", "tests\Loja.Core.UnitTests\Loja.Core.UnitTests.csproj", "{35745C96-9207-5C60-BAE6-1B3551928A58}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.LojaCore.UnitTests", "tests\Loja.LojaCore.UnitTests\Loja.LojaCore.UnitTests.csproj", "{35745C96-9207-5C60-BAE6-1B3551928A58}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

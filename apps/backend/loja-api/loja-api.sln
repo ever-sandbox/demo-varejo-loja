@@ -1,11 +1,15 @@
-
+﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.Api", "src\Loja.Api\Loja.Api.csproj", "{AC37D649-97BC-5137-8E16-8F9DC8FE3C01}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.LojaApi.Api", "src\Loja.LojaApi.Api\Loja.LojaApi.Api.csproj", "{AC37D649-97BC-5137-8E16-8F9DC8FE3C01}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.Api.UnitTests", "tests\Loja.Api.UnitTests\Loja.Api.UnitTests.csproj", "{72A49561-0384-5BBC-84E2-52F4E8971B90}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.LojaApi.UnitTests", "tests\Loja.LojaApi.UnitTests\Loja.LojaApi.UnitTests.csproj", "{72A49561-0384-5BBC-84E2-52F4E8971B90}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{40BA1DC5-1B21-4DFD-AB3C-07D6D4BED75A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Loja.LojaApi.IntegrationTests", "tests\Loja.LojaApi.IntegrationTests\Loja.LojaApi.IntegrationTests.csproj", "{3152FE0E-88F2-4630-BE0F-EB453805112D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,5 +25,12 @@ Global
 		{72A49561-0384-5BBC-84E2-52F4E8971B90}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{72A49561-0384-5BBC-84E2-52F4E8971B90}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{72A49561-0384-5BBC-84E2-52F4E8971B90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3152FE0E-88F2-4630-BE0F-EB453805112D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3152FE0E-88F2-4630-BE0F-EB453805112D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3152FE0E-88F2-4630-BE0F-EB453805112D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3152FE0E-88F2-4630-BE0F-EB453805112D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3152FE0E-88F2-4630-BE0F-EB453805112D} = {40BA1DC5-1B21-4DFD-AB3C-07D6D4BED75A}
 	EndGlobalSection
 EndGlobal

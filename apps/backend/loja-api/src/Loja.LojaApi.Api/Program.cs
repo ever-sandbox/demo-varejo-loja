@@ -1,0 +1,13 @@
+using Loja.LojaCore;
+
+var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+
+app.MapGet("/health", () => Results.Ok(new { status = "ok" }));
+app.MapGet("/v1/saudacoes", (string? nome) => Results.Ok(new { mensagem = Greeting.For(nome ?? "") }));
+app.MapGet("/versao", () => Results.Ok(new { servico = "loja-api" }));
+
+app.Run();
+
+// Exposto para os testes de integração (WebApplicationFactory).
+public partial class Program;
