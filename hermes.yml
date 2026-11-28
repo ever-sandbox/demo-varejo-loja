@@ -9,6 +9,7 @@ ciclo:
   ambientes:
     - nome: dev
       automatico: true
+      smoke: true
     - nome: homolog
       promove_de: dev
       smoke: true
@@ -21,5 +22,12 @@ seguranca:
   nivel: bronze            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
+alvos:
+  smoke:
+    loja-api:
+      porta: 8080
+      caminho: /health
+      contem: ok
+
 engine:
-  ref: hermes/v0.7.0
+  ref: hermes/v0.8.0
