@@ -1,0 +1,7 @@
+alvo: loja-api
+assinada: true
+candidata: 2
+commit: 3615909354cf495caca6f3663ceeca3d1cb27d63
+digest: sha256:2cadbcbbd4e4b703c8c5435952ff5dfa3a0f711b3d2af7b65ae9215b24efc77e
+execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46164216673
+imagem: ghcr.io/ever-sandbox/loja-loja-api
