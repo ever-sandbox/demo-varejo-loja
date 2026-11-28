@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: catalogo-importador
+  title: catalogo-importador
+  description: Importa produtos e publica o evento loja.catalogo.produto.importado.v1
+  tags: [loja]
+  annotations:
+    github.com/project-slug: ever-sandbox/demo-varejo-loja
+    backstage.io/source-location: url:https://github.com/ever-sandbox/demo-varejo-loja/tree/main/apps/backend/catalogo/importador
+    backstage.io/techdocs-ref: dir:.
+    sonarqube.org/project-key: demo-varejo-loja:catalogo-importador
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/squad-loja
+  system: loja

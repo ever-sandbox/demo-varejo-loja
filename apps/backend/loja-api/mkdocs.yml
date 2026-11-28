@@ -1,0 +1,9 @@
+site_name: loja-api
+site_description: API de pedidos e saudações da loja
+repo_url: https://github.com/ever-sandbox/demo-varejo-loja
+edit_uri: edit/main/apps/backend/loja-api/docs/
+plugins:
+  - techdocs-core
+nav:
+  - Visão geral: index.md
+  - Operação: operacao.md

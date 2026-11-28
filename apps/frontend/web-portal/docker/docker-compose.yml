@@ -1,0 +1,8 @@
+# Stack local do web-portal. A partir da raiz: docker compose -f apps/frontend/web-portal/docker/docker-compose.yml up --build
+name: web-portal
+services:
+  web-portal:
+    build:
+      context: ../../../..
+      dockerfile: apps/frontend/web-portal/Dockerfile
+    ports: ["4200:8080"]

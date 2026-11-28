@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: loja
+  title: loja
+  description: Produto loja (demo-varejo-loja), monorepo de demonstração do Hermes.
+  annotations:
+    github.com/project-slug: ever-sandbox/demo-varejo-loja
+    backstage.io/techdocs-ref: dir:.
+spec:
+  owner: group:default/squad-loja
+---
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: demo-varejo-loja
+  description: Componentes do monorepo demo-varejo-loja
+spec:
+  targets:
+    - ./apps/backend/loja-api/catalog-info.yaml
+    - ./apps/backend/catalogo/api/catalog-info.yaml
+    - ./apps/backend/catalogo/importador/catalog-info.yaml
+    - ./apps/frontend/web-portal/catalog-info.yaml
+    - ./shared/libraries/loja-core/catalog-info.yaml

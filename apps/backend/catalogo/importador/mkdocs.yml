@@ -1,0 +1,9 @@
+site_name: catalogo-importador
+site_description: Importa produtos e publica o evento loja.catalogo.produto.importado.v1
+repo_url: https://github.com/ever-sandbox/demo-varejo-loja
+edit_uri: edit/main/apps/backend/catalogo/importador/docs/
+plugins:
+  - techdocs-core
+nav:
+  - Visão geral: index.md
+  - Operação: operacao.md

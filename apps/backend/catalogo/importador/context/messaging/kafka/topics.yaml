@@ -1,0 +1,6 @@
+# Configuração do tópico (aplicada pela plataforma de mensageria, não por este repositório).
+topics:
+  - name: loja.catalogo.produto.importado.v1
+    partitions: 3
+    retention: 7d
+    dlq: loja.catalogo.produto.importado.v1.dlq

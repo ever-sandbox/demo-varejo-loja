@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "loja.catalogo.produto.importado.v1",
+  "title": "ProdutoImportado",
+  "type": "object",
+  "required": ["sku", "nome", "precoCentavos", "importadoEm"],
+  "additionalProperties": false,
+  "properties": {
+    "sku": {"type": "string"},
+    "nome": {"type": "string"},
+    "precoCentavos": {"type": "integer", "minimum": 0},
+    "importadoEm": {"type": "string", "format": "date-time"}
+  }
+}

@@ -1,0 +1,8 @@
+# Stack local do catalogo-api. A partir da raiz: docker compose -f apps/backend/catalogo/api/docker/docker-compose.yml up --build
+name: catalogo-api
+services:
+  catalogo-api:
+    build:
+      context: ../../../../..
+      dockerfile: apps/backend/catalogo/api/Dockerfile
+    ports: ["8081:8080"]

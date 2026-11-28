@@ -1,0 +1,9 @@
+site_name: loja-core
+site_description: Biblioteca compartilhada do domínio da loja
+repo_url: https://github.com/ever-sandbox/demo-varejo-loja
+edit_uri: edit/main/shared/libraries/loja-core/docs/
+plugins:
+  - techdocs-core
+nav:
+  - Visão geral: index.md
+  - Operação: operacao.md

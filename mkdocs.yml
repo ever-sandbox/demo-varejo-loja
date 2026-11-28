@@ -1,0 +1,14 @@
+site_name: loja
+site_description: Produto loja (demo-varejo-loja)
+repo_url: https://github.com/ever-sandbox/demo-varejo-loja
+edit_uri: edit/main/docs/
+plugins:
+  - techdocs-core
+nav:
+  - Visão geral: index.md
+  - Ambiente local: local.md
+  - Decisões (ADR):
+      - adr/0001-registrar-decisoes.md
+      - adr/0002-nome-do-repositorio.md
+      - adr/0003-artefatos-do-hermes.md
+      - adr/0004-imagens-com-id-do-target.md

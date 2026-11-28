@@ -1,0 +1,8 @@
+title: Produto
+type: object
+required: [id, sku, nome, precoCentavos]
+properties:
+  id: {type: string, format: uuid}
+  sku: {type: string}
+  nome: {type: string}
+  precoCentavos: {type: integer, minimum: 0}

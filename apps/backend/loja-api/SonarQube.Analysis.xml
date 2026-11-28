@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Configuração do SonarScanner for .NET deste target (o scanner não lê sonar-project.properties).
+     Uso: dotnet sonarscanner begin /k:"demo-varejo-loja:loja-api" /s:"$PWD/SonarQube.Analysis.xml" -->
+<SonarQubeAnalysisProperties xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <Property Name="sonar.projectKey">demo-varejo-loja:loja-api</Property>
+  <Property Name="sonar.projectName">loja-api</Property>
+  <Property Name="sonar.exclusions">**/bin/**,**/obj/**</Property>
+  <Property Name="sonar.cs.opencover.reportsPaths">**/TestResults/**/coverage.opencover.xml</Property>
+</SonarQubeAnalysisProperties>
