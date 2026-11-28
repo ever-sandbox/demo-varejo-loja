@@ -10,6 +10,6 @@ alvos:
     digest: sha256:2cadbcbbd4e4b703c8c5435952ff5dfa3a0f711b3d2af7b65ae9215b24efc77e
     imagem: ghcr.io/ever-sandbox/loja-loja-api
 candidata: 2
-commit: 525578b304fdf79a9508458e2e82925b07fc2f4f
+commit: 0000000000000000000000000000000000000000
 de: homolog
 para: prod
