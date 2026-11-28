@@ -1,0 +1,18 @@
+# Candidata gerada pelo Hermes. Imutável depois do merge (REL001).
+alvos:
+  catalogo-api:
+    digest: sha256:12b5b79708bec5def310e88f6351bbe5b188f03eb166eb62ac11e85e62c6d5a0
+    imagem: ghcr.io/ever-sandbox/loja-catalogo-api
+    versao: 1.0.0
+  catalogo-importador:
+    digest: sha256:cc52028094c181c5c211cd85a5880cc32d35dc4b90cb4ea483adb0b1b8379cb3
+    imagem: ghcr.io/ever-sandbox/loja-catalogo-importador
+    versao: 1.0.0
+  loja-api:
+    digest: sha256:f1de2095ef14b2ddcaa71aea7ecdaec8548805129eef5f4ae57ab9b62437fcd7
+    imagem: ghcr.io/ever-sandbox/loja-loja-api
+    versao: 1.1.0
+candidata: 4
+commit: a36537744e1d5d076b523124988f06e89b36d987
+de: homolog
+para: prod
