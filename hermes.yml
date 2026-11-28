@@ -18,7 +18,7 @@ ciclo:
       aprovadores: []         # vazio = aprovadores padrão da org
 
 seguranca:
-  nivel: bronze            # wood | bronze | silver | gold
+  nivel: wood            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
 engine:
