@@ -1,7 +1,7 @@
 alvo: catalogo-api
 assinada: true
-commit: b58cd1cec9c76df01fc642a1809fbfc8ed439661
-digest: sha256:223b8c90e70fdca6916567710a910938212457752a194bc7fa7257cdad7bb592
-execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46176344907
+commit: 7df710e31b36cd193ac87c8eb35f2b1d6e36950c
+digest: sha256:472dc496fdacc402234ebe8b50e73b36cc5beb19c47ca27a601fe047ce485654
+execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46177221484
 imagem: ghcr.io/ever-sandbox/loja-catalogo-api
 versao: 1.0.0
