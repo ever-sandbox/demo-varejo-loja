@@ -25,10 +25,10 @@ seguranca:
 
 alvos:
   smoke:
-    loja-api:
-      porta: 8080
-      caminho: /health
-      contem: ok
+    loja-api: {porta: 8080, caminho: /health, contem: ok}
+    catalogo-api: {porta: 8080, caminho: /health, contem: ok}
+    catalogo-importador: {porta: 8080, caminho: /health, contem: ok}
+    web-portal: {porta: 8080, caminho: /health, contem: ok}
 
 engine:
   ref: hermes/v0.20.0

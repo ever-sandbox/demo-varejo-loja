@@ -1,0 +1,28 @@
+# Alertas do web-portal. Todo alerta tem impacto, owner, severidade, escalonamento e runbook.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: web-portal
+  labels: {app: web-portal, app.kubernetes.io/part-of: loja}
+spec:
+  groups:
+    - name: web-portal
+      rules:
+        - alert: WebPortalIndisponivel
+          expr: sum(up{job="web-portal"}) == 0
+          for: 5m
+          labels: {severity: critical, owner: squad-loja, escalation: plantao-loja}
+          annotations:
+            summary: "web-portal sem nenhuma réplica respondendo"
+            impact: "Portal web da loja (Angular) fora do ar"
+            runbook_url: "observability/runbooks/web-portal.md#indisponivel"
+        - alert: WebPortalErrosAltos
+          expr: |
+            sum(rate(http_server_requests_total{job="web-portal",status=~"5.."}[5m]))
+              / sum(rate(http_server_requests_total{job="web-portal"}[5m])) > 0.02
+          for: 10m
+          labels: {severity: warning, owner: squad-loja, escalation: canal-loja}
+          annotations:
+            summary: "web-portal com mais de 2% de respostas 5xx"
+            impact: "Parte das requisições falhando"
+            runbook_url: "observability/runbooks/web-portal.md#erros-altos"
