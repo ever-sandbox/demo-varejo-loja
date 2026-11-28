@@ -1,6 +1,6 @@
 alvo: catalogo-importador
 assinada: true
-commit: f6a365836f9e55184e6c43987024e42d0274658b
-digest: sha256:67356d4a44fc3a3a85444030465f88e256ead077301ccd27fc478a610a81c330
-execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46168298894
+commit: 7eaec28c483bdcf34e8c917afeee3977a96c2b6e
+digest: sha256:c6372cdc41fe29498474a9ac2eb957ed0b7dcebce49c4800d231436ebaff6fe0
+execucao: https://github.com/ever-sandbox/sandbox-monorepo/actions/runs/46170374579
 imagem: ghcr.io/ever-sandbox/loja-catalogo-importador
