@@ -3,6 +3,8 @@ name: hermes
 
 on:
   pull_request:
+  pull_request_review:
+    types: [submitted]   # reavalia a aprovação de produção
   merge_group:
   push:
     branches: [main]
@@ -11,11 +13,12 @@ permissions:
   contents: read
   statuses: write
   packages: write
+  pull-requests: read
 
 jobs:
   hermes:
-    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.4.0
+    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.5.0
     with:
-      engine-ref: hermes/v0.4.0
+      engine-ref: hermes/v0.5.0
     secrets:
       hermes-token: ${{ secrets.HERMES_PAT }}
