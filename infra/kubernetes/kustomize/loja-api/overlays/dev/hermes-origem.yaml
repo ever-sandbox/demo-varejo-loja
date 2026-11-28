@@ -1,7 +1,7 @@
 alvo: loja-api
 assinada: true
-commit: 77bb197a39cad1f94ab009b1b8d5df6ed4eb8205
-digest: sha256:dbd8b6f9bc45f3e0f4b79f0ce09e29fd81e28681eae47f49b6c3753fcb72b9d3
-execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/46181211117
+commit: 1b1b2fad46cea12ec9700ded6d72c9ff509ec7f2
+digest: sha256:47aed989f2dd1b1a585fb74f44ae82d602e34ce249c96aee56d7e8205042cc5e
+execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/46181429819
 imagem: ghcr.io/ever-sandbox/loja-api
 versao: 1.2.0
