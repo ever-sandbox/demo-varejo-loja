@@ -19,7 +19,7 @@ ciclo:
       aprovadores: []         # vazio = aprovadores padrão da org
 
 seguranca:
-  nivel: bronze            # wood | bronze | silver | gold
+  nivel: silver            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
 alvos:
@@ -30,4 +30,4 @@ alvos:
       contem: ok
 
 engine:
-  ref: hermes/v0.8.2
+  ref: hermes/v0.9.0-rc.1
