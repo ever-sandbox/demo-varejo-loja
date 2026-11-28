@@ -4,7 +4,7 @@ metadata:
   name: loja-api
   labels: {app: loja-api}
 spec:
-  replicas: 1
+  replicas: "um"
   selector:
     matchLabels: {app: loja-api}
   template:
