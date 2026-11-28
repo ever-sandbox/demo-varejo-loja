@@ -1,0 +1,23 @@
+{
+  "folders": [
+    { "name": "loja (raiz)", "path": "." },
+    { "name": "loja-api", "path": "apps/backend/loja-api" },
+    { "name": "catalogo", "path": "apps/backend/catalogo" },
+    { "name": "web-portal", "path": "apps/frontend/web-portal" }
+  ],
+  "settings": {
+    "files.exclude": { "**/bin": true, "**/obj": true, "**/node_modules": true, "**/target": true }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-dotnettools.csdevkit",
+      "vscjava.vscode-java-pack",
+      "vmware.vscode-spring-boot",
+      "angular.ng-template",
+      "ms-azuretools.vscode-docker",
+      "redhat.vscode-yaml",
+      "mtxr.sqltools",
+      "sonarsource.sonarlint-vscode"
+    ]
+  }
+}

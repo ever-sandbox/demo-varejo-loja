@@ -1,0 +1,25 @@
+{
+  "name": "loja",
+  "build": { "dockerfile": "Dockerfile", "context": ".." },
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1.6.3": {}
+  },
+  "postCreateCommand": "bash .devcontainer/scripts/check-toolchain.sh",
+  "forwardPorts": [8080, 5432, 4200],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csdevkit",
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-spring-boot",
+        "angular.ng-template",
+        "ms-azuretools.vscode-docker",
+        "redhat.vscode-yaml",
+        "mtxr.sqltools",
+        "mtxr.sqltools-driver-pg",
+        "sonarsource.sonarlint-vscode"
+      ]
+    }
+  }
+}
