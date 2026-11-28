@@ -1,6 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 images:
-- digest: sha256:24a2b224e6832d2e909e18ac865d3e9a3f2fb7a025c89451ffaeb1dfcfd58cc7
+- digest: sha256:aaa60d18c250051e39b1372253523c36787472dfe73cf03cb40257a697015c59
   name: ghcr.io/ever-sandbox/loja-loja-api
 kind: Kustomization
 resources:
