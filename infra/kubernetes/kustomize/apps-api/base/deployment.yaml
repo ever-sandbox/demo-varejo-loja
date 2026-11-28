@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: apps-api
+  labels: {app: apps-api}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: apps-api}
+  template:
+    metadata:
+      labels: {app: apps-api}
+    spec:
+      securityContext: {runAsNonRoot: true}
+      containers:
+        - name: apps-api
+          image: ghcr.io/ever-sandbox/loja-apps-api
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}
