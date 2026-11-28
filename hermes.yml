@@ -22,4 +22,4 @@ seguranca:
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
 engine:
-  ref: hermes/v0.6.0
+  ref: hermes/v0.7.0

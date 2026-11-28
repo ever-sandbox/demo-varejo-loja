@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalogo-api
+  labels: {app: catalogo-api}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: catalogo-api}
+  template:
+    metadata:
+      labels: {app: catalogo-api}
+    spec:
+      securityContext: {runAsNonRoot: true}
+      containers:
+        - name: catalogo-api
+          image: ghcr.io/ever-sandbox/loja-catalogo-api
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}

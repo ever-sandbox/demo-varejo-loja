@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalogo-importador
+  labels: {app: catalogo-importador}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: catalogo-importador}
+  template:
+    metadata:
+      labels: {app: catalogo-importador}
+    spec:
+      securityContext: {runAsNonRoot: true}
+      containers:
+        - name: catalogo-importador
+          image: ghcr.io/ever-sandbox/loja-catalogo-importador
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}
