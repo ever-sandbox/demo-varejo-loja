@@ -30,4 +30,4 @@ alvos:
       contem: ok
 
 engine:
-  ref: hermes/v0.8.0
+  ref: hermes/v0.8.1
