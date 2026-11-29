@@ -3,7 +3,7 @@ name: hermes
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened, labeled]   # labeled: aprovação em modo dev
+    types: [opened, synchronize, reopened, edited, labeled]   # edited: título; labeled: modo dev
   pull_request_review:
     types: [submitted]   # reavalia a aprovação de produção
   merge_group:
@@ -19,8 +19,8 @@ permissions:
 
 jobs:
   hermes:
-    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.20.6
+    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.21.0
     with:
-      engine-ref: hermes/v0.20.6
+      engine-ref: hermes/v0.21.0
     secrets:
       hermes-token: ${{ secrets.HERMES_PAT }}
