@@ -9,6 +9,6 @@ RUN dotnet publish apps/backend/loja-api/src/Loja.LojaApi.Api/Loja.LojaApi.Api.c
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 COPY --from=build /out .
-USER app
+USER $APP_UID
 EXPOSE 8080
 ENTRYPOINT ["dotnet", "Loja.LojaApi.Api.dll"]
