@@ -1,8 +1,8 @@
 alvo: web-portal
 assinada: true
-candidata: 5
-commit: 1b1b2fad46cea12ec9700ded6d72c9ff509ec7f2
-digest: sha256:42c030100f063ea0f5674557086bfd7fc2f37bf7a7580569115237335196c00d
-execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/46181429819
+candidata: 7
+commit: 9691c05ca54a2eacc3947a2a3602da873b8974e5
+digest: sha256:1df1ac1e4883b2b80117a395dd2ea177d8d7cd3678ff644fd52772edfe5d3062
+execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/46214661268
 imagem: ghcr.io/ever-sandbox/web-portal
 versao: 1.0.0
