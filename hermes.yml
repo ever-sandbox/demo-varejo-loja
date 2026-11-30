@@ -31,4 +31,4 @@ alvos:
     web-portal: {porta: 8080, caminho: /health, contem: ok}
 
 engine:
-  ref: hermes/v0.28.0
+  ref: hermes/v0.28.1
