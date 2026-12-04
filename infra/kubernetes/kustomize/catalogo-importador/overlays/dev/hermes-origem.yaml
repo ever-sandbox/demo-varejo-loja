@@ -1,7 +1,8 @@
 alvo: catalogo-importador
 assinada: true
-commit: a24f701dddc1e019ee5e38063b305b54a06edeed
-digest: sha256:87937b0590d31a4bec51594bee965ba515c8a3037e544abd201bce4ff7b8ad2d
-execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/47228461269
+commit: f91d9aad0fbb41a7751ee4c085d59bb365f69a5d
+digest: sha256:aa3be54f5cdb718f8634bbcd32402a87989c284880d857d76fb91bd3b0147275
+execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/47253404363
+hash_conteudo: sha256:f66983fa00c73a1e3f3e0197a06ae368ae0b1dd1e95a902825a3daa2415f41c9
 imagem: ghcr.io/ever-sandbox/catalogo-importador
 versao: 1.1.0
