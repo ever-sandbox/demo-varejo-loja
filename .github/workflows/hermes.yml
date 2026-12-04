@@ -19,15 +19,15 @@ permissions:
 
 jobs:
   hermes:
-    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.33.0
+    uses: ever-sandbox/hermes-engine/.github/workflows/ci.yml@hermes/v0.34.0
     with:
-      engine-ref: hermes/v0.33.0
+      engine-ref: hermes/v0.34.0
     secrets:
       # App Hermes Entrega (ADR 0027): a chave só existe no environment hermes-entrega.
       HERMES_ENTREGA_CHAVE: ${{ secrets.HERMES_ENTREGA_CHAVE }}
       # PAT de reserva: só sem token de App (a org pode proibir com governanca.permitir_pat).
       hermes-token: ${{ secrets.HERMES_PAT }}
-      HERMES_LEITURA_CHAVE: ${{ secrets.HERMES_LEITURA_CHAVE }}   # opcional: aprovadores por time
+      HERMES_LEITURA_CHAVE: ${{ secrets.HERMES_LEITURA_CHAVE }}   # aprovadores por time e .github privado
       # Opcional: avisos no Teams (ADR 0024/0025). Sem os secrets, nada é enviado.
       teams-webhook: ${{ secrets.HERMES_TEAMS_WEBHOOK }}
       teams-canais: ${{ secrets.HERMES_TEAMS_CANAIS }}
