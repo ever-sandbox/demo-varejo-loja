@@ -1,6 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 images:
-- digest: sha256:f83119be752208ea53196c08bb0cfc7b25d226cc8d1b3261fba5f49e96e9d9aa
+- digest: sha256:aa3be54f5cdb718f8634bbcd32402a87989c284880d857d76fb91bd3b0147275
   name: ghcr.io/ever-sandbox/catalogo-importador
 kind: Kustomization
 resources:
