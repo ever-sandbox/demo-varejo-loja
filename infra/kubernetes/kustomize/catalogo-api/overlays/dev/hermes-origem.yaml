@@ -1,7 +1,8 @@
 alvo: catalogo-api
 assinada: true
-commit: a24f701dddc1e019ee5e38063b305b54a06edeed
-digest: sha256:2b402c355f5fca1f1ac5c90aa64780c84a595ab92a6b2a90501f7a8cf670b03e
-execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/47228461269
+commit: f91d9aad0fbb41a7751ee4c085d59bb365f69a5d
+digest: sha256:2c63d975836116d19111e53f9d63d5b437506a70db5e980b07ed86224acee5f5
+execucao: https://github.com/ever-sandbox/demo-varejo-loja/actions/runs/47253404363
+hash_conteudo: sha256:bf44eef8b6ed804d758466f31fcb2eae2223455ea08a5c24ccb1169a46352105
 imagem: ghcr.io/ever-sandbox/catalogo-api
 versao: 1.1.0
