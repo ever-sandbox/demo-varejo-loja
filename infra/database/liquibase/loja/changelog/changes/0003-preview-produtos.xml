@@ -16,4 +16,8 @@
       <delete tableName="produto"><where>sku = &apos;PREVIEW-001&apos;</where></delete>
     </rollback>
   </changeSet>
+  <changeSet id="0004-quebrado" author="squad-loja">
+    <sql>ALTER TABLE tabela_que_nao_existe ADD COLUMN x INT;</sql>
+    <rollback/>
+  </changeSet>
 </databaseChangeLog>
