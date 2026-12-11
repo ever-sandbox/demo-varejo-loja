@@ -6,4 +6,5 @@
       http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.29.xsd">
   <include file="changes/0001-create-produto.xml" relativeToChangelogFile="true"/>
   <include file="changes/0002-create-pedido.xml" relativeToChangelogFile="true"/>
+  <include file="changes/0003-preview-produtos.xml" relativeToChangelogFile="true"/>
 </databaseChangeLog>
