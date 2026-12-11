@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.29.xsd">
+  <!-- Dados de exemplo só para o ambiente de preview do PR (contexto "preview"). -->
+  <changeSet id="0003-preview-produtos" author="squad-loja" context="preview">
+    <insert tableName="produto">
+      <column name="id" value="00000000-0000-0000-0000-000000000001"/>
+      <column name="sku" value="PREVIEW-001"/>
+      <column name="nome" value="Produto de exemplo do preview"/>
+      <column name="preco_centavos" valueNumeric="1990"/>
+    </insert>
+    <rollback>
+      <delete tableName="produto"><where>sku = &apos;PREVIEW-001&apos;</where></delete>
+    </rollback>
+  </changeSet>
+</databaseChangeLog>

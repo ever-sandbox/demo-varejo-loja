@@ -9,7 +9,7 @@ app.MapGet("/health", (HttpResponse response) =>
     return Results.Ok(new { status = "ok" });
 });
 app.MapGet("/v1/saudacoes", (string? nome) => Results.Ok(new { mensagem = Greeting.For(nome ?? "") }));
-app.MapGet("/versao", () => Results.Ok(new { servico = "loja-api" }));
+app.MapGet("/versao", () => Results.Ok(new { servico = "loja-api", preview = "poc 1" }));
 
 app.Run();
 
